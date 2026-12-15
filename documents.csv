@@ -1,0 +1,52 @@
+id,title,category,content
+1,Introduction to Python,Python,Python is a popular programming language used for web development automation data analysis and artificial intelligence.
+2,Python Variables,Python,Variables store data values in Python. Python supports integers floats strings and Boolean data types.
+3,Python Data Types,Python,Python provides built-in data types such as integers strings lists tuples dictionaries and sets.
+4,Python Functions,Python,Functions are reusable blocks of code that perform specific tasks and help organize Python programs.
+5,Python Loops,Python,Python loops allow programmers to execute statements repeatedly using for loops and while loops.
+6,Python Lists,Python,Lists are ordered mutable collections used to store multiple items in a single Python variable.
+7,Python Dictionaries,Python,Dictionaries store information as key value pairs and provide efficient access to associated values.
+8,Python Libraries,Python,Python libraries provide reusable code and tools for tasks such as data analysis scientific computing and machine learning.
+9,Python File Handling,Python,Python supports reading writing and managing files using built-in functions such as open read and write.
+10,Python Object Oriented Programming,Python,Python supports object oriented programming using classes objects inheritance and encapsulation.
+11,Introduction to NumPy,NumPy,NumPy is a Python library used for numerical computing scientific calculations and working with multidimensional arrays.
+12,NumPy Arrays,NumPy,NumPy arrays store numerical data efficiently and support fast mathematical operations on large datasets.
+13,NumPy Array Creation,NumPy,NumPy provides functions such as array zeros ones and arange to create numerical arrays.
+14,NumPy Mathematical Operations,NumPy,NumPy supports mathematical operations such as addition subtraction multiplication division and exponentiation.
+15,NumPy Array Indexing,NumPy,Array indexing allows users to access specific elements from one dimensional and multidimensional NumPy arrays.
+16,NumPy Array Slicing,NumPy,Array slicing extracts selected portions of an array using start stop and step positions.
+17,NumPy Statistics,NumPy,NumPy provides statistical functions such as mean median standard deviation minimum and maximum.
+18,NumPy Broadcasting,NumPy,Broadcasting allows NumPy to perform arithmetic operations on arrays with compatible shapes.
+19,NumPy Linear Algebra,NumPy,NumPy provides linear algebra functions for matrix multiplication determinants eigenvalues and matrix inversion.
+20,NumPy Random Numbers,NumPy,NumPy random module generates random numbers and samples for simulations experiments and machine learning.
+21,Introduction to Pandas,Pandas,Pandas is a Python library used for data manipulation data cleaning and data analysis.
+22,Pandas DataFrames,Pandas,DataFrames are two dimensional tabular data structures containing rows and columns with labeled axes.
+23,Pandas Series,Pandas,Series are one dimensional labeled data structures used to store values with an associated index.
+24,Pandas Data Loading,Pandas,The read_csv function loads CSV files into Pandas DataFrames for data analysis.
+25,Pandas Missing Values,Pandas,Pandas provides functions such as isnull fillna and dropna to identify and handle missing data.
+26,Pandas Data Cleaning,Pandas,Data cleaning involves removing duplicates handling missing values correcting data types and fixing inconsistent records.
+27,Pandas Filtering,Pandas,Filtering selects rows from a DataFrame based on conditions applied to one or more columns.
+28,Pandas GroupBy,Pandas,The groupby function groups records and calculates aggregated statistics for different categories.
+29,Pandas Data Visualization,Pandas,Pandas supports basic data visualization using plotting functions for charts and graphs.
+30,Pandas Data Merging,Pandas,The merge and concat functions combine datasets using common columns or by stacking rows.
+31,Introduction to Machine Learning,Machine Learning,Machine learning enables computers to learn patterns from data and make predictions without explicit programming for every task.
+32,Supervised Learning,Machine Learning,Supervised learning trains models using labeled examples containing input features and known target values.
+33,Unsupervised Learning,Machine Learning,Unsupervised learning discovers hidden patterns and structures in datasets without labeled target values.
+34,Classification,Machine Learning,Classification algorithms predict discrete categories such as spam or not spam and positive and negative outcomes.
+35,Regression,Machine Learning,Regression algorithms predict continuous numerical values such as house prices temperature and sales.
+36,Decision Trees,Machine Learning,Decision trees make predictions by splitting data into branches based on feature conditions.
+37,Random Forest,Machine Learning,Random forest combines multiple decision trees to improve prediction accuracy and reduce overfitting.
+38,Model Training,Machine Learning,Model training uses historical data to learn patterns and estimate parameters for making future predictions.
+39,Model Evaluation,Machine Learning,Model evaluation measures predictive performance using accuracy precision recall F1 score and other metrics.
+40,Overfitting,Machine Learning,Overfitting occurs when a model learns training data too closely and performs poorly on unseen data.
+41,Introduction to Artificial Intelligence,AI,Artificial intelligence enables machines to perform tasks that typically require human intelligence such as reasoning learning and problem solving.
+42,Deep Learning,AI,Deep learning uses neural networks with multiple layers to learn complex patterns from large datasets.
+43,Neural Networks,AI,Neural networks consist of interconnected artificial neurons that process information and learn relationships from data.
+44,Natural Language Processing,AI,Natural language processing enables computers to understand analyze and generate human language.
+45,Computer Vision,AI,Computer vision allows AI systems to interpret images and videos and recognize objects and visual patterns.
+46,Generative AI,AI,Generative AI creates new content such as text images audio and code based on patterns learned from training data.
+47,Large Language Models,AI,Large language models process and generate human language and can answer questions summarize text and assist with writing.
+48,AI Chatbots,AI,AI chatbots use language processing and machine learning to understand user questions and generate conversational responses.
+49,Recommendation Systems,AI,Recommendation systems suggest relevant products movies or content based on user interests and behavioral patterns.
+50,AI Applications,AI,Artificial intelligence is used in healthcare finance education transportation robotics and many other industries.
+51,Introduction to Python Functions,Python,Python functions are reusable blocks of code that perform specific tasks.
