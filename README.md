@@ -17,14 +17,21 @@ User enters:
 System should:
 
 Generate query embedding.
+
 Search document embeddings.
+
 Calculate similarity.
+
 Rank documents.
+
 Display Top 5 relevant documents.
 
-Bonus
+Bonus:
 
 Add document categories.
+
 Filter results by category.
+
 Display similarity scores.
+
 Allow new documents to be added.
